@@ -215,6 +215,40 @@
     #languages .card { background: var(--languages-bg); }
     #tools .card { background: var(--tools-bg); }
 
+    #projects .card {
+      background: linear-gradient(135deg, rgba(30, 60, 114, 0.96), rgba(42, 82, 152, 0.92));
+      border-top: 3px solid var(--accent);
+    }
+
+    .project-card h3 {
+      margin-bottom: 0.7rem;
+      color: #fff;
+      font-size: 1.2rem;
+    }
+
+    .project-card .project-stack {
+      margin: 0.9rem 0;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .project-card p {
+      line-height: 1.6;
+    }
+
+    .project-card .project-link {
+      display: inline-block;
+      margin-top: 1rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .project-card .project-link:hover {
+      text-decoration: underline;
+    }
+
     .card:hover {
       transform: translateY(-10px);
       box-shadow: 0 15px 30px rgba(0,0,0,0.3);
@@ -380,6 +414,35 @@
       </div>
       <div class="card">
         <p>Tech enthusiast and Computer Science student pursuing an Integrated (B.Tech + M.Tech) at South Asian University. Passionate about Artificial Intelligence and Machine Learning. Actively developing Python, Web Design, and Data Structures skills to contribute to cutting-edge tech innovations.</p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="grid">
+        <article class="card project-card">
+          <h3>Defect Vision 2.0</h3>
+          <p>Industrial visual anomaly detection using frozen ResNet-18 features and a normal-patch memory bank. The inspection console supports anomaly heatmaps, region outlines, image uploads, and camera input.</p>
+          <p class="project-stack">Python | PyTorch | ResNet-18 | MVTec AD</p>
+          <p>On the MVTec AD bottle category, the model measured 100.0% image AUROC and 98.1% binned pixel AUROC. Results cover one category.</p>
+          <a class="project-link" href="https://github.com/Saurabh-Singh68/defect-vision" target="_blank" rel="noopener noreferrer">View project on GitHub <i class="fab fa-github"></i></a>
+        </article>
+
+        <article class="card project-card">
+          <h3>PINN Reliability Lab</h3>
+          <p>A Python toolkit and command-line interface for spatial error scoring and selective-risk evaluation of PINN predictions, with paired statistical tests and a 1D Poisson defect solver.</p>
+          <p class="project-stack">Python | NumPy | SciPy | pytest</p>
+          <p>On a ten-seed PINNacle Burgers2D holdout, boundary-aware scores reduced accepted-cell RMSE across multiple coverage levels. The benchmark is narrow and not compute-matched.</p>
+          <a class="project-link" href="https://github.com/Saurabh-Singh68/pinn-reliability-lab" target="_blank" rel="noopener noreferrer">View project on GitHub <i class="fab fa-github"></i></a>
+        </article>
+
+        <article class="card project-card">
+          <h3>ThermoPINN</h3>
+          <p>A physics-informed thermal-field project for synthetic transient heat conduction, including a Robin spectral model, a coordinate PINN baseline, and single-parameter inverse studies.</p>
+          <p class="project-stack">Python | PyTorch | PINNs | Spectral Methods</p>
+          <p>In a held-out synthetic comparison, the spectral model reported 0.00036 K RMSE versus 0.52446 K for the coordinate PINN. The spectral model uses known PDE coefficients and stronger structural assumptions.</p>
+          <a class="project-link" href="https://github.com/Saurabh-Singh68/ThermoPINN" target="_blank" rel="noopener noreferrer">View project on GitHub <i class="fab fa-github"></i></a>
+        </article>
       </div>
     </section>
 
